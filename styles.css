@@ -1,0 +1,89 @@
+@charset "UTF-8";
+/* Reset global para evitar problemas de box model */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos base */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Titulos y textos base */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    word-wrap: break-word;
+    margin-bottom: 1rem;
+}
+
+p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+/* Responsive: Pantallas pequeñas */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 1.5rem; /* 24px aprox */
+    }
+    p {
+        font-size: 1rem; /* 16px */
+    }
+}
+/* Responsive: Pantallas muy pequeñas */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.2rem; /* 19px aprox */
+    }
+    p {
+        font-size: 0.9rem; /* 14.5px aprox */
+    }
+}
+/* Modo oscuro para pantallas grandes */
+@media (prefers-color-scheme: dark) and (min-width: 769px) {
+    body {
+        background-color: black;
+        color: white;
+    }
+}
+
+/* * ----- CÓDIGO NUEVO ---- */
+.agregar {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    text-shadow: 2px 2px 2px #000;
+    letter-spacing: 1px;
+    margin-right: 20px;
+}
+
+.eliminar {
+    background-color: #800;
+    color: #fff;
+    padding: 10px;
+    font-size: 18px;
+    text-shadow: 2px 2px 2px #000;
+    letter-spacing: 1px;
+}
+
+.contador {
+    margin-top: 20px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
